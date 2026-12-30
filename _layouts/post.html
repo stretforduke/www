@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign when = page.date | date: "%-d %B %Y" %}
+{% include band.html title=page.title subtitle=when %}
+<div class="wrap content">
+<p><a href="{{ '/blog/' | relative_url }}">← All posts</a></p>
+{{ content }}
+<p class="terms">{% for c in page.categories %}<a href="{{ '/category/' | append: c | downcase | append: '/' | relative_url }}">{{ c }}</a> {% endfor %}{% for t in page.tags %}<a href="{{ '/tag/' | append: t | downcase | append: '/' | relative_url }}">{{ t }}</a> {% endfor %}</p>
+</div>

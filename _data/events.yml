@@ -1,0 +1,119 @@
+# Gigs and themed nights. Add new ones anywhere; the site sorts them by date.
+# Future dates show under "Coming up" on the Events page.
+- date: 2026-12-22
+  title: "Christmas Ukulele Jam and Singalong"
+  url: "https://fb.me/e/8uSNPCkZK"
+- date: 2026-12-12
+  title: "Stretford Uke at the Christmas Fair"
+  url: "https://fb.me/e/7JcNMfUYv"
+- date: 2026-12-05
+  title: "Stretford Uke at the Grub Stretford"
+  url: "https://fb.me/e/8MwlUSwXW"
+- date: 2026-11-14
+  title: "Stretford Uke at the Christmas Light Switch On 2026"
+  url: "https://fb.me/e/50zcVZOwp"
+- date: 2026-10-27
+  title: "Stretford Uke's Horror Ukulele Jam"
+  url: "https://fb.me/e/7dLinhA79"
+- date: 2026-09-20
+  title: "Stretford Uke at Longford Park Community Allotment"
+  url: "https://fb.me/e/9c87yHQYm"
+- date: 2026-09-19
+  title: "Stretford Uke at South of the River Beer Festival"
+  url: "https://fb.me/e/8tEbaSjRu"
+- date: 2026-09-12
+  title: "Stretford Uke at Chorlton Pride"
+  url: "https://fb.me/e/cDfl9CRuX"
+- date: 2026-05-10
+  title: "Stretford Uke at Longford Park Community Allotment’s Open Day"
+  url: "https://fb.me/e/5CLpCtn62"
+- date: 2026-03-28
+  title: "Stretford Uke at The StretFest"
+  url: "https://www.facebook.com/events/1898252510891807"
+- date: 2026-03-17
+  title: "St. Patrick's Day Ukulele Singalong"
+  url: "https://fb.me/e/4ayQygQ9b"
+- date: 2025-12-16
+  title: "Stretford Uke's Christmas Ukulele Jam"
+  url: "https://fb.me/e/3GzZxBiKV"
+- date: 2025-12-14
+  title: "Stretford Uke at Manchester Central Library's Christmas Extravaganza"
+  url: "https://fb.me/e/6RvgU3Fy0"
+- date: 2025-12-13
+  title: "Stretford Uke at The Christmas Fair"
+  url: "https://fb.me/e/3PtHedBQ6"
+- date: 2025-10-28
+  title: "Stretford Uke's Horror Ukulele Jam, BrewChimp Stretford"
+  url: "https://fb.me/e/56bIvkDG4"
+- date: 2025-10-01
+  title: "Older Person’s Day, Stretford Public Hall [Trafford Carers]"
+  url: "https://fb.me/e/2ekNZPr3J"
+- date: 2025-09-21
+  title: "Stretford Uke at Longford Park Community Allotment"
+  url: "https://fb.me/e/3cqR87so3"
+- date: 2025-09-20
+  title: "Diamond Daze in aid of St Ann's Hospice, Prairie Schooner Taphouse, Urmston"
+  url: "https://fb.me/e/6TEuX7Mv0"
+- date: 2025-09-12
+  title: "Stretford Uke at South of the River Beer Festival"
+  url: "https://www.facebook.com/events/677811761245137"
+- date: 2025-09-07
+  title: "Stretford Uke at Ivy Green Allotments"
+  url: "https://fb.me/e/6LJnNLiWi"
+- date: 2025-08-17
+  title: "Stretford Uke at John Leigh Park"
+  url: "https://fb.me/e/I2xCV1T6f"
+- date: 2025-06-29
+  title: "Stretford Uke at Worthington Park's Summer Picnic"
+  url: "https://fb.me/e/3eVqOQzBq"
+- date: 2025-06-28
+  title: "Stretford Uke at The Weekender, Campfield"
+  url: "https://fb.me/e/6bSAfFx1W"
+- date: 2025-06-22
+  title: "Stretford Uke at Ashton Park's Picnic in the Park"
+  url: "https://fb.me/e/8u4ZLF3Nc"
+- date: 2025-06-07
+  title: "Stretford Uke at Stretford Socials"
+  url: "https://fb.me/e/5HBMvefkj"
+- date: 2025-05-11
+  title: "Stretford Uke at Longford Park Community Allotment"
+  url: "https://fb.me/e/2sN51zwfa"
+- date: 2024-12-17
+  title: "Christmas Ukulele Jam and Singalong"
+  url: "/events/christmasjam-2024/"
+- date: 2023-12-19
+  title: "Christmas Ukulele Jam and Singalong"
+  url: "/events/christmasjam-2023/"
+- date: 2023-09-17
+  title: "Stretford Uke at Longford Park Community Allotment"
+  url: "/events/longfordpark/"
+- date: 2023-08-13
+  title: "Stretford Uke in Victoria Park"
+  url: "/events/victoriapark/"
+- date: 2023-05-14
+  title: "Stretford Uke at Longford Park Community Allotment"
+  url: "/events/longfordpark-2023/"
+- date: 2022-12-20
+  title: "Christmas Ukulele Jam and Singalong"
+  url: "/events/christmasjam-2022/"
+- date: 2022-11-27
+  title: "Big Christmas Ukulele Singalong at Stretford Christmas Market"
+  url: "/christmasmarket/"
+- date: 2022-09-25
+  title: "Stretford Uke at Longford Park Community Allotment"
+  url: "/events/longfordpark-2022/"
+- date: 2022-09-04
+  title: "Stretford Uke at Ivy Green Allotments"
+  url: "/events/ivygreen/"
+- date: 2022-05-22
+  title: "Stretford Uke at Seymour Grove Allotments"
+  url: "/seymourgrove/"
+- date: 2020-02-21
+  title: "Big Madchester and Beyond Ukulele Singalong"
+  url: "/madchester/"
+- date: 2019-12-20
+  title: "Big Christmas Ukulele Singalong"
+  url: "/christmas/"
+- date: 2019-10-18
+  title: "Big Horror Ukulele Singalong"
+  url: "/horror/"

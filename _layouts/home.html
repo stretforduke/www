@@ -1,0 +1,33 @@
+---
+layout: default
+---
+<section class="band hero">
+  <div class="wrap">
+    <h1>Tuesday<br>night<br>uke jam</h1>
+    <div><p>7:30pm · Free · BrewChimp Stretford</p><a class="btn white" href="{{ '/find-us/' | relative_url }}">Come along</a></div>
+  </div>
+</section>
+<img class="banner" src="{{ '/assets/images/home/img_0860.webp' | relative_url }}" alt="Stretford Uke playing to a crowd">
+<section class="dark">
+  <div class="wrap">
+    <h2>Your first Tuesday</h2>
+    <p class="lead">Strumming, singing, and bringing people together. We welcome players of every age and skill level. Grab your uke and jump in!</p>
+    <ol class="steps">
+      <li><h3>Turn up</h3><p>Any Tuesday from 7:30pm. No booking, no charge. Buy a drink to support our hosts.</p></li>
+      <li><h3>Borrow a uke</h3><p>We usually have spares. Or just come to listen and sing.</p></li>
+      <li><h3>Play along</h3><p>Start with the easier songs, then call out requests from 8:30pm until around 10.</p></li>
+    </ol>
+    <img src="{{ '/assets/images/home/20240130_204943-1.webp' | relative_url }}" alt="Players around a table at a weekly jam" loading="lazy">
+    <a class="btn red" href="https://songbook.stretforduke.co.uk">Open the songbook</a>
+  </div>
+</section>
+<div class="wrap content wide">
+  <h2>Events</h2>
+  {% assign today = site.time | date: "%Y-%m-%d" %}
+  {% assign latest = site.data.events | sort: "date" | reverse %}
+  <ul class="gigs">
+  {% assign shown = 0 %}
+  {% for e in latest %}{% assign d = e.date | date: "%Y-%m-%d" %}{% if shown < 4 and d <= today %}{% assign shown = shown | plus: 1 %}<li><span class="date">{{ e.date | date: "%-d %b" }}</span><a href="{% if e.url contains '://' %}{{ e.url }}{% else %}{{ e.url | relative_url }}{% endif %}">{{ e.title }}</a></li>{% endif %}{% endfor %}
+  </ul>
+  <p><a class="btn" href="{{ '/events/' | relative_url }}">All events</a></p>
+</div>

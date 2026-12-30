@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js");</script>
+{% seo %}
+<link rel="icon" href="{{ '/assets/brand/favicon-64.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/brand/icon-180.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% feed_meta %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand/logo-white.png' | relative_url }}" alt="Stretford Uke home" width="111" height="76"></a>
+    <button class="menu-button" aria-controls="menu" aria-expanded="false" aria-label="Menu" hidden><span></span></button>
+    <nav id="menu">
+      {% for item in site.navigation %}<a href="{{ item.url | relative_url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>BrewChimp Stretford, 166 Barton Rd, M32 8DP</p>
+    {% include social.html %}
+    <p><a href="{{ '/blog/' | relative_url }}">Blog</a> · <a href="{{ '/inclusivity/' | relative_url }}">Inclusivity</a> · <a href="{{ '/privacy/' | relative_url }}">Privacy</a></p>
+  </div>
+</footer>
+<script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+<ul class="social">
+{% for s in site.social %}<li><a href="{{ s.url }}" aria-label="Stretford Uke on {{ s.name }}">{% capture icon %}icons/{{ s.icon }}.svg{% endcapture %}{% include {{ icon }} %}</a></li>
+{% endfor %}</ul>

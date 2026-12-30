@@ -1,0 +1,8 @@
+---
+layout: default
+---
+{% include band.html title=page.title %}
+<div class="wrap content">
+{% assign list = site.categories[page.category] %}
+{% include post-list.html posts=list %}
+</div>

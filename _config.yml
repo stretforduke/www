@@ -1,0 +1,36 @@
+title: Stretford Uke
+description: Greater Manchester's friendliest ukulele community. Free weekly jam every Tuesday in Stretford.
+url: https://stretforduke.co.uk
+baseurl: ""
+lang: en-GB
+theme: null
+permalink: /:year/:month/:day/:title/
+timezone: UTC
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+# Main menu
+navigation:
+  - {title: Weekly Jam, url: /jam/}
+  - {title: Events, url: /events/}
+  - {title: Songbook, url: "https://songbook.stretforduke.co.uk"}
+  - {title: Find Us, url: /find-us/}
+  - {title: FAQs, url: /faqs/}
+  - {title: Contact, url: /contact/}
+
+social:
+  - {name: Facebook, icon: facebook, url: "https://www.facebook.com/StretfordUke"}
+  - {name: Instagram, icon: instagram, url: "https://www.instagram.com/stretforduke/"}
+  - {name: Threads, icon: threads, url: "https://www.threads.net/@stretforduke"}
+  - {name: Bluesky, icon: bluesky, url: "https://bsky.app/profile/stretforduke.bsky.social"}
+  - {name: TikTok, icon: tiktok, url: "https://www.tiktok.com/@stretforduke"}
+  - {name: YouTube, icon: youtube, url: "https://www.youtube.com/channel/UCeU18eIF6UHcvSltFVIX4Og"}
+
+exclude: [Gemfile, Gemfile.lock, vendor, README.md]

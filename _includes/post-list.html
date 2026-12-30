@@ -1,0 +1,3 @@
+<ul class="posts">
+{% for p in include.posts %}<li><span>{{ p.date | date: "%-d %B %Y" }}</span><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+{% endfor %}</ul>

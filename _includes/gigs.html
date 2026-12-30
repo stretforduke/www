@@ -1,0 +1,3 @@
+<ul class="gigs">
+{% for e in include.events %}<li><span class="date">{{ e.date | date: "%-d %b" }}</span><a href="{% if e.url contains '://' %}{{ e.url }}{% else %}{{ e.url | relative_url }}{% endif %}">{{ e.title }}</a></li>
+{% endfor %}</ul>

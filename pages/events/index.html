@@ -1,0 +1,25 @@
+---
+layout: default
+permalink: /events/
+title: Events
+---
+{% include band.html title="Events" subtitle="Jams, singalongs and gigs around Manchester" %}
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% assign events = site.data.events | sort: "date" | reverse %}
+<div class="wrap content wide">
+  <div class="next">
+    <h2>Coming up</h2>
+    <p><strong><a href="{{ '/jam/' | relative_url }}">Weekly Ukulele Jam</a></strong> · every Tuesday, 7:30pm, BrewChimp Stretford</p>
+    {% assign coming = "" %}
+    {% for e in site.data.events %}{% assign d = e.date | date: "%Y-%m-%d" %}{% if d >= today %}{% assign coming = "yes" %}<p data-until="{{ d }}"><strong><a href="{{ e.url }}">{{ e.title }}</a></strong> · {{ e.date | date: "%A %-d %B" }}</p>{% endif %}{% endfor %}
+    {% if coming == "" %}<p>No special events announced yet. Follow us on <a href="https://www.facebook.com/StretfordUke/upcoming_hosted_events">Facebook</a> to hear first.</p>{% endif %}
+  </div>
+  {% assign year = "" %}
+  {% for e in events %}
+    {% assign d = e.date | date: "%Y-%m-%d" %}{% if d >= today %}{% continue %}{% endif %}
+    {% assign y = e.date | date: "%Y" %}
+    {% if y != year %}{% if year != "" %}</ul>{% endif %}<h2>{{ y }}</h2><ul class="gigs">{% assign year = y %}{% endif %}
+    <li><span class="date">{{ e.date | date: "%-d %b" }}</span><a href="{% if e.url contains '://' %}{{ e.url }}{% else %}{{ e.url | relative_url }}{% endif %}">{{ e.title }}</a></li>
+  {% endfor %}
+  {% if year != "" %}</ul>{% endif %}
+</div>
