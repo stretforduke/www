@@ -28,7 +28,6 @@ navigation:
 social:
   - {name: Facebook, icon: facebook, url: "https://www.facebook.com/StretfordUke"}
   - {name: Instagram, icon: instagram, url: "https://www.instagram.com/stretforduke/"}
-  - {name: Threads, icon: threads, url: "https://www.threads.net/@stretforduke"}
   - {name: Bluesky, icon: bluesky, url: "https://bsky.app/profile/stretforduke.bsky.social"}
   - {name: TikTok, icon: tiktok, url: "https://www.tiktok.com/@stretforduke"}
   - {name: YouTube, icon: youtube, url: "https://www.youtube.com/channel/UCeU18eIF6UHcvSltFVIX4Og"}

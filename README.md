@@ -7,6 +7,5 @@ https://stretforduke.co.uk, built by GitHub Pages from this repo. The songbook i
 - **Pages**: `pages/<name>/index.md`. Pictures and PDFs are in `assets/images/`.
 - **Menu and social links**: `_config.yml`.
 - **Maps and Spotify**: copy an `embed-hold` block from an existing page; don't paste an `<iframe>`.
-- **Contact form**: messages appear in the songbook's leaders' list at https://songbook.stretforduke.co.uk/inbox/.
 
 Preview locally: `bundle install && bundle exec jekyll serve`.

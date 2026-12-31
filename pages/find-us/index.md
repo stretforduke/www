@@ -4,7 +4,7 @@ permalink: /find-us/
 title: Find Us
 ---
 
-Our regular ukulele jams and singalongs are at [BrewChimp Stretford](https://www.brewchimp.co.uk/brewchimp-stretford). This is two doors down from our old home The Sip Club, so if you’ve been to one of our previous events, it’s easy to find.
+Our regular ukulele jams are at [BrewChimp Stretford](https://www.brewchimp.co.uk/brewchimp-stretford), which is located in Stretford town centre.
 
 <div class="embed"><a class="embed-hold" href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2376.2461943078197!2d-2.3158862840655168!3d53.44618517492923!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487badbcc1b56959%3A0xc0301fd88942f71c!2sBrewChimp%20Stretford!5e0!3m2!1sen!2suk!4v1629317839704!5m2!1sen!2suk"><span class="embed-hold-label">Show map</span><span class="embed-hold-note">Google Maps may set cookies</span></a></div>
 
