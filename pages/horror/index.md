@@ -16,7 +16,7 @@ Ukuleles and costumes optional!
 
 ## **Big Horror Ukulele Singalong songbook**
 
-[Get the Horror songbook]({{ site.baseurl }}/songbook/)
+[Get the Horror songbook](https://songbook.stretforduke.co.uk/)
 
 [See the songs in our songbook](https://songbook.stretforduke.co.uk/).
 

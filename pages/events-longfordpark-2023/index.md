@@ -38,7 +38,7 @@ We’ll be doing two sets, starting at 2pm and 3pm, with a short break between.
 * Cum On Feel The Noize – Slade (pg57)
 * I Am the Resurrection – The Stone Roses (pg122)
 
-Page numbers are for **v3.0** of the main Stretford Uke songbook. Download it from the [songbook]({{ site.baseurl }}/songbook/) page.
+Page numbers are for **v3.0** of the main Stretford Uke songbook. Download it from the [songbook](https://songbook.stretforduke.co.uk/) page.
 
 If you want to print out a copy of the setlist, you can download a PDF version below.
 

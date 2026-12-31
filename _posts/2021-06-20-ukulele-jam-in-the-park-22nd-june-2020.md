@@ -15,4 +15,4 @@ We won't have a screen, so you'll need to bring your own copy of the songbook on
 
 We'll start at 7:30pm with the first session, following the song list. We'll then carry on to an open jam with people calling out requests from the songbook.
 
-Sign up for the [Facebook event](https://www.facebook.com/StretfordUke/events/), download the [songbook]({{ site.baseurl }}/songbook/) or view the [song list]({{ site.baseurl }}/jam/song-list/).
+Sign up for the [Facebook event](https://www.facebook.com/StretfordUke/events/), download the [songbook](https://songbook.stretforduke.co.uk/) or view the [song list]({{ site.baseurl }}/jam/song-list/).

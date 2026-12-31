@@ -47,9 +47,9 @@ We'll have two sessions of Christmas songs, starting at 7:30pm, with a break in-
 
 ## Christmas Ukulele Jam songbook
 
-For our Christmas Ukulele Jam, we will be using our existing Big Christmas Ukulele Singalong songbook. You can download it from our songbook page at the following link.
+For our Christmas Ukulele Jam, we will be using our existing Big Christmas Ukulele Singalong songbook. You'll find it on our songbook website at the following link.
 
-[Get the Christmas songbook]({{ site.baseurl }}/songbook/)
+[Get the Christmas songbook](https://songbook.stretforduke.co.uk/)
 
 [See the songs in our songbook](https://songbook.stretforduke.co.uk/)
 

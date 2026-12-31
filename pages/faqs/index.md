@@ -50,7 +50,7 @@ Absolutely. We have players of all abilities at our Ukulele Jams and Singalongs.
 <details markdown="1">
 <summary>What songs will be played at the weekly Uke Jam?</summary>
 
-We play a wide range of old and new songs at our Ukulele Jams and Singalongs. Head over to the [songbook]({{ site.baseurl }}/songbook/) page, to have a look at our songbooks. We also arrange themed Singalongs, where we play songs on a theme, such as our fantastic [Big Madchester Singalong]({{ site.baseurl }}/madchester/).
+We play a wide range of old and new songs at our Ukulele Jams and Singalongs. Head over to the [songbook website](https://songbook.stretforduke.co.uk/) to have a look at our songbooks, or listen to the [songbook playlist on Spotify](https://open.spotify.com/playlist/13ELnUXdItZDVSxGkOooCh). We also arrange themed Singalongs, where we play songs on a theme, such as our fantastic [Big Madchester Singalong]({{ site.baseurl }}/madchester/).
 
 </details>
 

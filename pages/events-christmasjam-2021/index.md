@@ -19,9 +19,9 @@ All I Want For Christmas Is You, Fairtytale of New York, I Wish It Could Be Chri
 
 ## Christmas Ukulele Jam songbook
 
-For our Christmas Ukulele Jam, we will be using our existing Big Christmas Ukulele Singalong songbook. You can download it from our songbook page at the following link.
+For our Christmas Ukulele Jam, we will be using our existing Big Christmas Ukulele Singalong songbook. You'll find it on our songbook website at the following link.
 
-[Get the Christmas songbook]({{ site.baseurl }}/songbook/)
+[Get the Christmas songbook](https://songbook.stretforduke.co.uk/)
 
 [See the songs in our songbook](https://songbook.stretforduke.co.uk/)
 

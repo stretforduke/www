@@ -16,7 +16,7 @@ All I Want For Christmas Is You, Fairtytale of New York, I Wish It Could Be Chri
 
 ## Big Christmas Ukulele Singalong songbook
 
-[Get the Christmas songbook]({{ site.baseurl }}/songbook/)
+[Get the Christmas songbook](https://songbook.stretforduke.co.uk/)
 
 [See the songs in our songbook](https://songbook.stretforduke.co.uk/)
 

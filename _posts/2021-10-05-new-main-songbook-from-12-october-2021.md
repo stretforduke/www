@@ -11,7 +11,7 @@ With lockdown and all, it's been a while since we've made any changes to our mai
 
 With v2.6 of the main songbook, we've taken the opportunity to pull in some of our favourites from the Big Ukulele Singalong songbooks, so we can play them at our Weekly Ukulele Jams. We've also added a few new songs to play, covering everything from Kim Wilde, through Bob Dylan to The Doors.
 
-We'll be using the new songbook at our next Weekly Ukulele Jam on the **12 October 2021**, so make sure you grab yourself a copy onto your device (apologies to anyone who's printed it out). [Download v2.6 now from the songbook page]({{ site.baseurl }}/songbook/)
+We'll be using the new songbook at our next Weekly Ukulele Jam on the **12 October 2021**, so make sure you grab yourself a copy onto your device (apologies to anyone who's printed it out). [Download v2.6 now from the songbook page](https://songbook.stretforduke.co.uk/)
 
 ## New songs in v2.6
 
@@ -64,4 +64,4 @@ We'll be using the new songbook at our next Weekly Ukulele Jam on the **12 Octob
 * Wake Me Up Before You Go-Go – Wham! (Medium)
 * Waterfall – The Stone Roses (Medium)
 
-[Download v2.6 now from the songbook page]({{ site.baseurl }}/songbook/)
+[Download v2.6 now from the songbook page](https://songbook.stretforduke.co.uk/)

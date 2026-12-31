@@ -14,7 +14,7 @@ Life of Brian, Shaun of the Dead, Midnight Cowboy, Rocky, Flashdance, Goodfellas
 
 ## Big Ukulele Singalong at the Movies songbook
 
-[Get the Movies songbook]({{ site.baseurl }}/songbook/)
+[Get the Movies songbook](https://songbook.stretforduke.co.uk/)
 
 [See the songs in our songbook](https://songbook.stretforduke.co.uk/)
 

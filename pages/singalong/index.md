@@ -10,9 +10,9 @@ Our **Big Ukulele Singalongs** are regular get-togethers, welcoming everyone, wh
 
 ## **Join in**
 
-**Ukulele players** - Bring your ukulele and our songbook. This is available to download as a PDF file in either portrait or landscape format, from our [songbook]({{ site.baseurl }}/songbook/) page.
+**Ukulele players** - Bring your ukulele and our songbook. This is available to download as a PDF file in either portrait or landscape format, from our [songbook downloads](https://songbook.stretforduke.co.uk/downloads/) page.
 
-**Singers** - Don't play ukulele and just want to join in singing? Then download the [songbook]({{ site.baseurl }}/songbook/) too, which has all the lyrics in it.
+**Singers** - Don't play ukulele and just want to join in singing? Then download the [songbook](https://songbook.stretforduke.co.uk/) too, which has all the lyrics in it.
 
 [![YouTube video](https://img.youtube.com/vi/UnRVnW7WHsk/hqdefault.jpg)](https://www.youtube.com/watch?v=UnRVnW7WHsk)
 

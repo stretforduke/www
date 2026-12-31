@@ -29,7 +29,7 @@ Too old or too young to remember Madchester? Then check out this Granada documen
 
 ## Big Madchester Ukulele Singalong songbook
 
-[Get the Madchester songbook]({{ site.baseurl }}/songbook/)
+[Get the Madchester songbook](https://songbook.stretforduke.co.uk/)
 
 [See the songs in our songbook](https://songbook.stretforduke.co.uk/)
 

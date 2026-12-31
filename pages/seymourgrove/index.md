@@ -14,7 +14,7 @@ We'll be doing two sessions on the day, with a break in-between. So plenty of ti
 
 ## Setlist
 
-We have split the setlist into two sessions, at 12:30pm and 1:30pm. All songs are in our main songbook, download it from the [Songbook page]({{ site.baseurl }}/songbook/).
+We have split the setlist into two sessions, at 12:30pm and 1:30pm. All songs are in our main songbook, find it on the [songbook website](https://songbook.stretforduke.co.uk/).
 
 ![]({{ site.baseurl }}/assets/images/pages/seymourgrove/seymour-grove-allotments-setlist.webp){: loading="lazy"}
 
