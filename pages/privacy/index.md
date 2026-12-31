@@ -4,7 +4,11 @@ permalink: /privacy/
 title: Privacy
 ---
 
-This site has no analytics or advertising and sets no cookies of its own.
+This site has no advertising and sets no cookies of its own.
+
+## Analytics
+
+We use Cloudflare Web Analytics to count visits and see which pages are read. It doesn't use cookies, and Cloudflare says it doesn't track people from site to site.
 
 ## Contact form
 
