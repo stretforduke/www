@@ -34,3 +34,7 @@ social:
   - {name: YouTube, icon: youtube, url: "https://www.youtube.com/channel/UCeU18eIF6UHcvSltFVIX4Og"}
 
 exclude: [Gemfile, Gemfile.lock, vendor, README.md]
+
+# the old WordPress feed address, so existing subscribers carry on getting posts
+feed:
+  path: feed/index.xml
